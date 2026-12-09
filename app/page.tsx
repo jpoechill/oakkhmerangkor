@@ -77,25 +77,43 @@ export default function Home() {
 
           <ScrollReveal className="mb-5 flex w-full justify-center px-10 pb-5 sm:pt-16 lg:pt-6">
             <div className="flex w-full max-w-[1040px] flex-col">
-              <h2 className="text-md text-center font-bold">Recent Events</h2>
+              <h2 className="text-md text-center font-bold">Upcoming Events</h2>
+              <hr className="mb-8 mt-2" />
+              <article className="mx-auto w-full max-w-[640px] overflow-hidden rounded-2xl shadow-xl">
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSfToZa6bmih_4md15c_2UKHQzfIztGed_xVo4iI_jAb2jAbsQ/viewform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28904] focus-visible:ring-offset-2"
+                >
+                  <Image
+                    src="/events/2027-dance-lesson-season.jpg"
+                    alt="2027 Dance Lesson Season. Sign-up deadline December 15, 2026. Late sign-ups are not accepted. Practice starts January 7, 2027 at 6:30pm at the Oakland Inter-Stake Center. Opens the registration form in a new tab."
+                    width={902}
+                    height={1024}
+                    className="h-auto w-full"
+                    priority
+                    sizes="(max-width: 640px) 100vw, 640px"
+                  />
+                </a>
+              </article>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal className="mb-5 flex w-full justify-center px-10 pb-5 pt-8 sm:pt-12">
+            <div className="flex w-full max-w-[1040px] flex-col">
+              <h2 className="text-md text-center font-bold">Past Events</h2>
               <hr className="mb-8 mt-2" />
               <article className="group/card grid w-full grid-cols-1 overflow-hidden rounded-2xl shadow-xl lg:grid-cols-8">
                 <div className="relative col-span-5 h-full min-h-[250px] w-full overflow-hidden">
-                  <a
-                    href="https://templehill.org/event/30th-annual-cambodian-new-year-celebration-at-temple-hill/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="relative block h-full min-h-[250px] w-full rounded-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28904] focus-visible:ring-offset-2 lg:rounded-l-2xl lg:rounded-r-none"
-                  >
-                    <Image
-                      src="/events/okadt_social_rect_01_021826.jpg"
-                      alt="Oakland Khmer Angkor Dance Troupe performers at Cambodian New Year"
-                      className="object-cover transition-transform duration-500 ease-out group-hover/card:scale-[1.02]"
-                      fill
-                      priority
-                      sizes="(max-width: 1024px) 100vw, 62.5vw"
-                    />
-                  </a>
+                  <Image
+                    src="/events/okadt_social_rect_01_021826.jpg"
+                    alt="Oakland Khmer Angkor Dance Troupe performers at Cambodian New Year"
+                    className="object-cover"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 62.5vw"
+                  />
                 </div>
                 <div className="col-span-3 flex flex-col p-5 font-light text-md">
                   <h3 className="text-lg font-bold">2026 Cambodian New Year Celebration</h3>
@@ -107,16 +125,8 @@ export default function Home() {
                     <p className="mt-4">4770 Lincoln Ave, Oakland, CA 94602</p>
                     <p className="mt-4">March 21, 2026 · 3pm–9pm</p>
                   </div>
-                  <p className="mt-4">
-                    <Link
-                      href="https://templehill.org/event/30th-annual-cambodian-new-year-celebration-at-temple-hill/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm font-medium text-[#F28904] transition-colors hover:text-[#5E489A]"
-                    >
-                      Reserve your free ticket
-                    </Link>
-                    <span className="text-sm text-[#333]"> (opens external site)</span>
+                  <p className="mt-4 text-sm text-[#333]">
+                    Reserve your free ticket (opens external site)
                   </p>
                 </div>
               </article>
